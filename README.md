@@ -30,7 +30,7 @@ Read the post: *[link to the Substack post]*
 
 ```
 /plugin marketplace add acuraintegurl/skills
-/plugin install design-skills@esther-design
+/plugin install esther-design@esther-design
 ```
 
 **Claude Code (just the skill)**: copy `skills/design-first-cut/` into `~/.claude/skills/`, or into `.claude/skills/` inside your project.
