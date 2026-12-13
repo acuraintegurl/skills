@@ -20,7 +20,7 @@ The steps below counter each one. Work through them in order. Steps 1 and 2 happ
 
 Rewrite every requirement as a job: **who** is trying to do **what**, **when**, and **what they do next**.
 
-> "Bill needs to see XYZ" → "Bill is confirming nothing is broken before his 9am standup. If XYZ is fine, he moves on. If not, he needs to know where to look."
+> "Bill needs to see XYZ" → "Bill is trying to confirm nothing is broken before his 9am executive risk meeting. If XYZ is fine, he moves on. If not, he needs to know where to look."
 
 Often the job is served by a *signal* ("all clear", "2 need attention"), not by showing the raw thing. If you can't work out the job from the spec, wireframe or handoff notes, write it down as an open question. Don't fill the gap with UI.
 
