@@ -1,0 +1,16 @@
+{
+  "name": "esther-design",
+  "owner": {
+    "name": "Esther Design"
+  },
+  "metadata": {
+    "description": "Agent skills for designers shipping in the agentic era."
+  },
+  "plugins": [
+    {
+      "name": "design-skills",
+      "source": "./",
+      "description": "Skills that help agents design like a designer: start from the job, not the parts list."
+    }
+  ]
+}

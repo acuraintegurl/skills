@@ -1,0 +1,9 @@
+{
+  "name": "design-skills",
+  "version": "0.1.0",
+  "description": "Skills that help agents design like a designer: start from the job, not the parts list.",
+  "author": {
+    "name": "Esther Design"
+  },
+  "license": "MIT"
+}
